@@ -80,19 +80,19 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Aiblockchain Domain Security](https://apis.io/security/aiblockchain/aiblockchain-domain-security/)
+- [Ai-Blockchain Domain Security](https://apis.io/security/aiblockchain/aiblockchain-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Aiblockchain Plans Pricing](https://apis.io/plans/aiblockchain/aiblockchain-plans-pricing/)
+- [Ai-Blockchain Plans Pricing](https://apis.io/plans/aiblockchain/aiblockchain-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Aiblockchain Rate Limits](https://apis.io/rate-limits/aiblockchain/aiblockchain-rate-limits/)
+- [Ai-Blockchain Rate Limits](https://apis.io/rate-limits/aiblockchain/aiblockchain-rate-limits/)
 
 ## Where to find this API
 
@@ -102,7 +102,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 2.6** — minimal · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 1.9** — minimal · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
@@ -136,8 +136,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 5.0** — Payments
+**Regulatory alignment 0.0** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/aiblockchain/](https://apis.io/providers/aiblockchain/).
 
